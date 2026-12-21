@@ -1,12 +1,30 @@
-# Dependencies
+# Dependencies (Root Vite App)
 node_modules
 .pnp
 .pnp.js
 
-# Build output
+# Build output (Root Vite App)
 dist
 dist-ssr
 *.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.venv/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Node / Next.js (frontend/)
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.vercel/
+frontend/tsconfig.tsbuildinfo
+frontend/next-env.d.ts
 
 # Logs
 logs
@@ -27,7 +45,10 @@ Thumbs.db
 *.sln
 *.sw?
 
-# Environment
+# Environment files
 .env
+.env.local
 .env.*
 !.env.example
+frontend/.env.local
+backend/.env

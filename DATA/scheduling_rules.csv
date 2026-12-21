@@ -1,0 +1,8 @@
+rule,value,description
+max_shifts_per_week,5,Batas maksimal shift per staf dalam periode 7 hari.
+min_rest_hours,11,Jeda minimum antarshift untuk staf yang sama.
+max_consecutive_days,5,Batas hari kerja berturut-turut (validasi sederhana).
+doctor_per_unit_shift,1,Kebutuhan dokter per unit pada setiap shift.
+nurse_per_unit_shift,2,Kebutuhan perawat per unit pada setiap shift.
+planning_period_days,7,Periode penjadwalan.
+dataset_type,synthetic,"Seluruh data dibuat secara sintetis untuk demonstrasi akademik, bukan data rumah sakit nyata."

@@ -1,0 +1,46 @@
+staff_id,staff_name,profession,primary_unit,max_shifts_per_week,max_consecutive_days,min_rest_hours
+D001,Dokter 01,Dokter,Rawat Inap,5,5,11
+D002,Dokter 02,Dokter,IGD,5,5,11
+D003,Dokter 03,Dokter,IGD,5,5,11
+D004,Dokter 04,Dokter,Rawat Inap,5,5,11
+D005,Dokter 05,Dokter,ICU,5,5,11
+D006,Dokter 06,Dokter,IGD,5,5,11
+D007,Dokter 07,Dokter,IGD,5,5,11
+D008,Dokter 08,Dokter,IGD,5,5,11
+D009,Dokter 09,Dokter,Rawat Inap,5,5,11
+D010,Dokter 10,Dokter,IGD,5,5,11
+D011,Dokter 11,Dokter,Rawat Inap,5,5,11
+D012,Dokter 12,Dokter,Rawat Inap,5,5,11
+D013,Dokter 13,Dokter,Rawat Inap,5,5,11
+D014,Dokter 14,Dokter,IGD,5,5,11
+D015,Dokter 15,Dokter,Rawat Inap,5,5,11
+N001,Perawat 01,Perawat,ICU,5,5,11
+N002,Perawat 02,Perawat,IGD,5,5,11
+N003,Perawat 03,Perawat,IGD,5,5,11
+N004,Perawat 04,Perawat,IGD,5,5,11
+N005,Perawat 05,Perawat,IGD,5,5,11
+N006,Perawat 06,Perawat,IGD,5,5,11
+N007,Perawat 07,Perawat,Rawat Inap,5,5,11
+N008,Perawat 08,Perawat,Rawat Inap,5,5,11
+N009,Perawat 09,Perawat,IGD,5,5,11
+N010,Perawat 10,Perawat,Rawat Inap,5,5,11
+N011,Perawat 11,Perawat,IGD,5,5,11
+N012,Perawat 12,Perawat,Rawat Inap,5,5,11
+N013,Perawat 13,Perawat,Rawat Inap,5,5,11
+N014,Perawat 14,Perawat,Rawat Inap,5,5,11
+N015,Perawat 15,Perawat,Rawat Inap,5,5,11
+N016,Perawat 16,Perawat,ICU,5,5,11
+N017,Perawat 17,Perawat,IGD,5,5,11
+N018,Perawat 18,Perawat,ICU,5,5,11
+N019,Perawat 19,Perawat,Rawat Inap,5,5,11
+N020,Perawat 20,Perawat,ICU,5,5,11
+N021,Perawat 21,Perawat,IGD,5,5,11
+N022,Perawat 22,Perawat,IGD,5,5,11
+N023,Perawat 23,Perawat,Rawat Inap,5,5,11
+N024,Perawat 24,Perawat,ICU,5,5,11
+N025,Perawat 25,Perawat,ICU,5,5,11
+N026,Perawat 26,Perawat,ICU,5,5,11
+N027,Perawat 27,Perawat,IGD,5,5,11
+N028,Perawat 28,Perawat,IGD,5,5,11
+N029,Perawat 29,Perawat,ICU,5,5,11
+N030,Perawat 30,Perawat,IGD,5,5,11
