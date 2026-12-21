@@ -1,0 +1,91 @@
+staff_id,unit,is_primary
+D001,Rawat Inap,True
+D001,IGD,False
+D002,IGD,True
+D002,Rawat Inap,False
+D003,IGD,True
+D003,ICU,False
+D004,Rawat Inap,True
+D004,ICU,False
+D005,ICU,True
+D005,Rawat Inap,False
+D006,IGD,True
+D006,Rawat Inap,False
+D007,IGD,True
+D007,ICU,False
+D008,IGD,True
+D008,Rawat Inap,False
+D009,Rawat Inap,True
+D009,IGD,False
+D010,IGD,True
+D010,Rawat Inap,False
+D011,Rawat Inap,True
+D011,IGD,False
+D012,Rawat Inap,True
+D012,ICU,False
+D013,Rawat Inap,True
+D013,ICU,False
+D014,IGD,True
+D014,ICU,False
+D015,Rawat Inap,True
+D015,IGD,False
+N001,ICU,True
+N001,IGD,False
+N002,IGD,True
+N002,ICU,False
+N003,IGD,True
+N003,Rawat Inap,False
+N004,IGD,True
+N004,ICU,False
+N005,IGD,True
+N005,ICU,False
+N006,IGD,True
+N006,ICU,False
+N007,Rawat Inap,True
+N007,ICU,False
+N008,Rawat Inap,True
+N008,ICU,False
+N009,IGD,True
+N009,Rawat Inap,False
+N010,Rawat Inap,True
+N010,ICU,False
+N011,IGD,True
+N011,ICU,False
+N012,Rawat Inap,True
+N012,ICU,False
+N013,Rawat Inap,True
+N013,ICU,False
+N014,Rawat Inap,True
+N014,IGD,False
+N015,Rawat Inap,True
+N015,ICU,False
+N016,ICU,True
+N016,IGD,False
+N017,IGD,True
+N017,ICU,False
+N018,ICU,True
+N018,IGD,False
+N019,Rawat Inap,True
+N019,IGD,False
+N020,ICU,True
+N020,Rawat Inap,False
+N021,IGD,True
+N021,Rawat Inap,False
+N022,IGD,True
+N022,Rawat Inap,False
+N023,Rawat Inap,True
+N023,IGD,False
+N024,ICU,True
+N024,Rawat Inap,False
+N025,ICU,True
+N025,IGD,False
+N026,ICU,True
+N026,IGD,False
+N027,IGD,True
+N027,ICU,False
+N028,IGD,True
+N028,Rawat Inap,False
+N029,ICU,True
+N029,Rawat Inap,False
+N030,IGD,True
+N030,Rawat Inap,False
